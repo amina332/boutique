@@ -1,5 +1,5 @@
 DROP DATABASE IF EXISTS boutique;
-CREATE DATABASE boutique CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE boutique
 USE boutique;
 CREATE TABLE clients (
 id_client INT UNSIGNED  NOT NULL AUTO_INCREMENT,
