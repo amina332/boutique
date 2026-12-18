@@ -1,19 +1,15 @@
--- 1. Lister tous les clients.
+USE boutique
 
--- 2. Lister les commandes d'au moins 100 MAD par montant décroissant.
+SELECT nom, prenom, email
+FROM client;
 
--- 3. Lister les clients qui ont une carte de fidélité.
+SELECT date_commande, montant_total
+FROM commandes
+WHERE montant_total >= 100
+ORDER BY montant_total DESC;
 
--- 4. Compter les commandes de chaque client, y compris les clients sans commande.
+SELECT client.nom , client.prenom,  fidelite.numero_carte_unique
+INNER JOIN cartes_fidelite AS fidelite ON fidelite.id_client = client.id_client;
 
--- 5. Calculer le montant total des commandes.
 
--- 6. Trouver le montant de la commande la plus chère.
-
--- 7. Lister les clients ayant au moins deux commandes par nombre de commandes décroissant.
-
--- 8a. Insérer une commande de 120 MAD pour un client existant.
-
--- 8b. Modifier le montant de cette commande à 150 MAD.
-
--- 8c. Supprimer cette même commande.
+SELECT client.nom, client.prenom COUNT 
